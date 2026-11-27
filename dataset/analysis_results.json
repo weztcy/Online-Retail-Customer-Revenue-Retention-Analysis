@@ -1,0 +1,683 @@
+{
+  "overall_kpis": {
+    "gross_sales_revenue": 20465198.39,
+    "cancellation_amount": -1462424.18,
+    "net_revenue": 19002774.21,
+    "cancellation_rate_pct": 7.15,
+    "bad_debt_adjustments_excluded": -147614.08,
+    "gross_orders": 40076,
+    "cancelled_orders": 8291,
+    "order_cancellation_rate_pct": 20.69,
+    "aov_gross": 510.66,
+    "aov_net": 474.17,
+    "identified_customers": 5878,
+    "repeat_customers": 4255,
+    "repeat_purchase_rate_pct": 72.39,
+    "one_time_customers": 1623,
+    "identified_net_revenue": 16289991.29,
+    "identified_net_revenue_share_pct": 85.72,
+    "guest_net_revenue": 2712782.92,
+    "guest_net_revenue_share_pct": 14.28,
+    "yoy_jan_nov_2010_net_rev": 8469038.69,
+    "yoy_jan_nov_2011_net_rev": 8557644.34,
+    "yoy_jan_nov_growth_pct": 1.05
+  },
+  "pareto_concentration": {
+    "top_10_pct_customers_count": 588,
+    "top_10_pct_net_revenue_share_pct": 63.27,
+    "top_20_pct_customers_count": 1176,
+    "top_20_pct_net_revenue_share_pct": 76.9,
+    "uk_net_revenue_share_pct": 84.9,
+    "top_5_countries": [
+      {
+        "country_clean": "United Kingdom",
+        "region_group": "United Kingdom",
+        "gross_revenue": 17399134.06,
+        "gross_orders": 36534,
+        "units_sold": 9187752,
+        "identified_customers": 5350,
+        "cancellation_amount": -1265833.21,
+        "cancelled_orders": 7314,
+        "net_revenue": 16133300.85,
+        "cancellation_rate_pct": 7.28,
+        "aov_net": 441.6,
+        "net_revenue_share_pct": 84.9
+      },
+      {
+        "country_clean": "Ireland",
+        "region_group": "Europe (excl. UK)",
+        "gross_revenue": 658767.31,
+        "gross_orders": 626,
+        "units_sold": 336329,
+        "identified_customers": 5,
+        "cancellation_amount": -48813.53,
+        "cancelled_orders": 180,
+        "net_revenue": 609953.78,
+        "cancellation_rate_pct": 7.41,
+        "aov_net": 974.37,
+        "net_revenue_share_pct": 3.21
+      },
+      {
+        "country_clean": "Netherlands",
+        "region_group": "Europe (excl. UK)",
+        "gross_revenue": 554038.09,
+        "gross_orders": 228,
+        "units_sold": 383879,
+        "identified_customers": 22,
+        "cancellation_amount": -5707.39,
+        "cancelled_orders": 21,
+        "net_revenue": 548330.7,
+        "cancellation_rate_pct": 1.03,
+        "aov_net": 2404.96,
+        "net_revenue_share_pct": 2.89
+      },
+      {
+        "country_clean": "Germany",
+        "region_group": "Europe (excl. UK)",
+        "gross_revenue": 425019.71,
+        "gross_orders": 789,
+        "units_sold": 225154,
+        "identified_customers": 107,
+        "cancellation_amount": -13060.55,
+        "cancelled_orders": 306,
+        "net_revenue": 411959.16,
+        "cancellation_rate_pct": 3.07,
+        "aov_net": 522.13,
+        "net_revenue_share_pct": 2.17
+      },
+      {
+        "country_clean": "France",
+        "region_group": "Europe (excl. UK)",
+        "gross_revenue": 350456.09,
+        "gross_orders": 622,
+        "units_sold": 271901,
+        "identified_customers": 95,
+        "cancellation_amount": -28722.7,
+        "cancelled_orders": 124,
+        "net_revenue": 321733.39,
+        "cancellation_rate_pct": 8.2,
+        "aov_net": 517.26,
+        "net_revenue_share_pct": 1.69
+      }
+    ],
+    "top_10_merchandise_skus": [
+      {
+        "StockCode": "22423",
+        "description_clean": "REGENCY CAKESTAND 3 TIER",
+        "is_merchandise": true,
+        "gross_revenue": 330590.32,
+        "units_sold": 26478,
+        "gross_orders": 3918,
+        "unique_customers": 1314,
+        "avg_unit_price": 14.19,
+        "cancellation_amount": -16545.3,
+        "units_cancelled": -1450,
+        "cancelled_orders": 341,
+        "net_revenue": 314045.02,
+        "cancellation_rate_pct": 5.0
+      },
+      {
+        "StockCode": "85123A",
+        "description_clean": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "is_merchandise": true,
+        "gross_revenue": 257724.71,
+        "units_sold": 94203,
+        "gross_orders": 5365,
+        "unique_customers": 1490,
+        "avg_unit_price": 3.08,
+        "cancellation_amount": -9387.1,
+        "units_cancelled": -3637,
+        "cancelled_orders": 134,
+        "net_revenue": 248337.61,
+        "cancellation_rate_pct": 3.64
+      },
+      {
+        "StockCode": "85099B",
+        "description_clean": "JUMBO BAG RED RETROSPOT",
+        "is_merchandise": true,
+        "gross_revenue": 180569.34,
+        "units_sold": 96757,
+        "gross_orders": 3989,
+        "unique_customers": 978,
+        "avg_unit_price": 2.33,
+        "cancellation_amount": -2168.82,
+        "units_cancelled": -1213,
+        "cancelled_orders": 83,
+        "net_revenue": 178400.52,
+        "cancellation_rate_pct": 1.2
+      },
+      {
+        "StockCode": "47566",
+        "description_clean": "PARTY BUNTING",
+        "is_merchandise": true,
+        "gross_revenue": 148318.28,
+        "units_sold": 28200,
+        "gross_orders": 2674,
+        "unique_customers": 894,
+        "avg_unit_price": 5.72,
+        "cancellation_amount": -1238.55,
+        "units_cancelled": -285,
+        "cancelled_orders": 23,
+        "net_revenue": 147079.73,
+        "cancellation_rate_pct": 0.84
+      },
+      {
+        "StockCode": "84879",
+        "description_clean": "ASSORTED COLOUR BIRD ORNAMENT",
+        "is_merchandise": true,
+        "gross_revenue": 129324.49,
+        "units_sold": 80082,
+        "gross_orders": 2807,
+        "unique_customers": 1010,
+        "avg_unit_price": 1.86,
+        "cancellation_amount": -774.07,
+        "units_cancelled": -511,
+        "cancelled_orders": 19,
+        "net_revenue": 128550.42,
+        "cancellation_rate_pct": 0.6
+      },
+      {
+        "StockCode": "22086",
+        "description_clean": "PAPER CHAIN KIT 50'S CHRISTMAS",
+        "is_merchandise": true,
+        "gross_revenue": 117760.29,
+        "units_sold": 35084,
+        "gross_orders": 2018,
+        "unique_customers": 896,
+        "avg_unit_price": 3.37,
+        "cancellation_amount": -1461.7,
+        "units_cancelled": -590,
+        "cancelled_orders": 16,
+        "net_revenue": 116298.59,
+        "cancellation_rate_pct": 1.24
+      },
+      {
+        "StockCode": "79321",
+        "description_clean": "CHILLI LIGHTS",
+        "is_merchandise": true,
+        "gross_revenue": 80540.88,
+        "units_sold": 15841,
+        "gross_orders": 1135,
+        "unique_customers": 304,
+        "avg_unit_price": 6.29,
+        "cancellation_amount": -635.75,
+        "units_cancelled": -145,
+        "cancelled_orders": 21,
+        "net_revenue": 79905.13,
+        "cancellation_rate_pct": 0.79
+      },
+      {
+        "StockCode": "22197",
+        "description_clean": "SMALL POPCORN HOLDER",
+        "is_merchandise": true,
+        "gross_revenue": 79520.2,
+        "units_sold": 88499,
+        "gross_orders": 2322,
+        "unique_customers": 601,
+        "avg_unit_price": 1.03,
+        "cancellation_amount": -616.58,
+        "units_cancelled": -804,
+        "cancelled_orders": 90,
+        "net_revenue": 78903.62,
+        "cancellation_rate_pct": 0.78
+      },
+      {
+        "StockCode": "22386",
+        "description_clean": "JUMBO BAG PINK POLKADOT",
+        "is_merchandise": true,
+        "gross_revenue": 76324.62,
+        "units_sold": 39437,
+        "gross_orders": 2245,
+        "unique_customers": 601,
+        "avg_unit_price": 2.41,
+        "cancellation_amount": -866.98,
+        "units_cancelled": -482,
+        "cancelled_orders": 25,
+        "net_revenue": 75457.64,
+        "cancellation_rate_pct": 1.14
+      },
+      {
+        "StockCode": "84347",
+        "description_clean": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+        "is_merchandise": true,
+        "gross_revenue": 71300.4,
+        "units_sold": 31409,
+        "gross_orders": 756,
+        "unique_customers": 300,
+        "avg_unit_price": 3.34,
+        "cancellation_amount": -330.45,
+        "units_cancelled": -9381,
+        "cancelled_orders": 6,
+        "net_revenue": 70969.95,
+        "cancellation_rate_pct": 0.46
+      }
+    ],
+    "top_5_cancelled_skus": [
+      {
+        "StockCode": "M",
+        "description_clean": "Manual",
+        "is_merchandise": false,
+        "gross_revenue": 339226.24,
+        "units_sold": 9629,
+        "gross_orders": 784,
+        "unique_customers": 438,
+        "avg_unit_price": 394.32,
+        "cancellation_amount": -422926.14,
+        "units_cancelled": -5444,
+        "cancelled_orders": 495,
+        "net_revenue": -83699.9,
+        "cancellation_rate_pct": 124.67
+      },
+      {
+        "StockCode": "AMAZONFEE",
+        "description_clean": "AMAZON FEE",
+        "is_merchandise": false,
+        "gross_revenue": 20467.8,
+        "units_sold": 3,
+        "gross_orders": 3,
+        "unique_customers": 0,
+        "avg_unit_price": 6822.6,
+        "cancellation_amount": -241988.3,
+        "units_cancelled": -33,
+        "cancelled_orders": 33,
+        "net_revenue": -221520.5,
+        "cancellation_rate_pct": 1182.29
+      },
+      {
+        "StockCode": "23843",
+        "description_clean": "PAPER CRAFT , LITTLE BIRDIE",
+        "is_merchandise": true,
+        "gross_revenue": 168469.6,
+        "units_sold": 80995,
+        "gross_orders": 1,
+        "unique_customers": 1,
+        "avg_unit_price": 2.08,
+        "cancellation_amount": -168469.6,
+        "units_cancelled": -80995,
+        "cancelled_orders": 1,
+        "net_revenue": 0.0,
+        "cancellation_rate_pct": 100.0
+      },
+      {
+        "StockCode": "23166",
+        "description_clean": "MEDIUM CERAMIC TOP STORAGE JAR",
+        "is_merchandise": true,
+        "gross_revenue": 81700.92,
+        "units_sold": 78033,
+        "gross_orders": 247,
+        "unique_customers": 138,
+        "avg_unit_price": 1.47,
+        "cancellation_amount": -77479.64,
+        "units_cancelled": -74494,
+        "cancelled_orders": 10,
+        "net_revenue": 4221.28,
+        "cancellation_rate_pct": 94.83
+      },
+      {
+        "StockCode": "BANK CHARGES",
+        "description_clean": "Bank Charges",
+        "is_merchandise": false,
+        "gross_revenue": 519.24,
+        "units_sold": 34,
+        "gross_orders": 33,
+        "unique_customers": 19,
+        "avg_unit_price": 15.27,
+        "cancellation_amount": -36001.49,
+        "units_cancelled": -76,
+        "cancelled_orders": 62,
+        "net_revenue": -35482.25,
+        "cancellation_rate_pct": 6933.5
+      }
+    ]
+  },
+  "cohort_benchmarks": {
+    "month_1": {
+      "cohorts_count": 23,
+      "weighted_customer_retention_pct": 23.45,
+      "weighted_revenue_retention_pct": 28.14
+    },
+    "month_3": {
+      "cohorts_count": 21,
+      "weighted_customer_retention_pct": 24.86,
+      "weighted_revenue_retention_pct": 31.06
+    },
+    "month_6": {
+      "cohorts_count": 18,
+      "weighted_customer_retention_pct": 22.08,
+      "weighted_revenue_retention_pct": 26.35
+    },
+    "month_12": {
+      "cohorts_count": 12,
+      "weighted_customer_retention_pct": 22.69,
+      "weighted_revenue_retention_pct": 33.86
+    },
+    "month_18": {
+      "cohorts_count": 6,
+      "weighted_customer_retention_pct": 20.9,
+      "weighted_revenue_retention_pct": 30.87
+    }
+  },
+  "rfm_segments": [
+    {
+      "rfm_segment": "Champions",
+      "customers": 1290,
+      "net_revenue": 11396998.7,
+      "gross_revenue": 11830003.22,
+      "cancellation_amount": -433004.52,
+      "avg_recency_days": 19.2,
+      "avg_frequency": 17.13,
+      "avg_net_monetary": 8834.88,
+      "median_net_monetary": 3876.7,
+      "customer_share_pct": 21.95,
+      "revenue_share_pct": 69.7,
+      "cancellation_rate_pct": 3.66
+    },
+    {
+      "rfm_segment": "Loyal Customers",
+      "customers": 708,
+      "net_revenue": 1828908.96,
+      "gross_revenue": 1885936.28,
+      "cancellation_amount": -57027.32,
+      "avg_recency_days": 83.72,
+      "avg_frequency": 7.78,
+      "avg_net_monetary": 2583.2,
+      "median_net_monetary": 1588.04,
+      "customer_share_pct": 12.04,
+      "revenue_share_pct": 11.19,
+      "cancellation_rate_pct": 3.02
+    },
+    {
+      "rfm_segment": "At Risk",
+      "customers": 1310,
+      "net_revenue": 875145.14,
+      "gross_revenue": 1081872.87,
+      "cancellation_amount": -206727.73,
+      "avg_recency_days": 411.52,
+      "avg_frequency": 2.42,
+      "avg_net_monetary": 668.05,
+      "median_net_monetary": 489.3,
+      "customer_share_pct": 22.29,
+      "revenue_share_pct": 5.35,
+      "cancellation_rate_pct": 19.11
+    },
+    {
+      "rfm_segment": "Can't Lose Them",
+      "customers": 224,
+      "net_revenue": 831863.85,
+      "gross_revenue": 879308.72,
+      "cancellation_amount": -47444.87,
+      "avg_recency_days": 340.0,
+      "avg_frequency": 8.94,
+      "avg_net_monetary": 3713.68,
+      "median_net_monetary": 2066.76,
+      "customer_share_pct": 3.81,
+      "revenue_share_pct": 5.09,
+      "cancellation_rate_pct": 5.4
+    },
+    {
+      "rfm_segment": "Potential Loyalists",
+      "customers": 712,
+      "net_revenue": 623057.15,
+      "gross_revenue": 814154.72,
+      "cancellation_amount": -191097.57,
+      "avg_recency_days": 25.25,
+      "avg_frequency": 2.59,
+      "avg_net_monetary": 875.08,
+      "median_net_monetary": 659.44,
+      "customer_share_pct": 12.11,
+      "revenue_share_pct": 3.81,
+      "cancellation_rate_pct": 23.47
+    },
+    {
+      "rfm_segment": "Need Attention",
+      "customers": 651,
+      "net_revenue": 491983.57,
+      "gross_revenue": 543607.06,
+      "cancellation_amount": -51623.49,
+      "avg_recency_days": 108.39,
+      "avg_frequency": 2.1,
+      "avg_net_monetary": 755.74,
+      "median_net_monetary": 529.73,
+      "customer_share_pct": 11.08,
+      "revenue_share_pct": 3.01,
+      "cancellation_rate_pct": 9.5
+    },
+    {
+      "rfm_segment": "Hibernating / Lost",
+      "customers": 817,
+      "net_revenue": 248308.48,
+      "gross_revenue": 284473.21,
+      "cancellation_amount": -36164.73,
+      "avg_recency_days": 474.99,
+      "avg_frequency": 1.0,
+      "avg_net_monetary": 303.93,
+      "median_net_monetary": 217.2,
+      "customer_share_pct": 13.9,
+      "revenue_share_pct": 1.52,
+      "cancellation_rate_pct": 12.71
+    },
+    {
+      "rfm_segment": "Recent Customers",
+      "customers": 166,
+      "net_revenue": 54775.09,
+      "gross_revenue": 55448.17,
+      "cancellation_amount": -673.08,
+      "avg_recency_days": 28.84,
+      "avg_frequency": 1.0,
+      "avg_net_monetary": 329.97,
+      "median_net_monetary": 232.86,
+      "customer_share_pct": 2.82,
+      "revenue_share_pct": 0.33,
+      "cancellation_rate_pct": 1.21
+    }
+  ],
+  "rfm_distributions": {
+    "recency_days": {
+      "mean": 200.87,
+      "std": 209.35,
+      "min": 0.0,
+      "q1": 25.0,
+      "median": 95.0,
+      "q3": 379.0,
+      "p90": 534.3,
+      "p99": 726.0,
+      "max": 738.0,
+      "skewness": 0.89
+    },
+    "frequency_orders": {
+      "mean": 6.29,
+      "std": 13.01,
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 3.0,
+      "q3": 7.0,
+      "p90": 13.0,
+      "p99": 46.0,
+      "max": 398.0,
+      "skewness": 12.64
+    },
+    "net_monetary": {
+      "mean": 2781.74,
+      "std": 13741.22,
+      "min": -10953.5,
+      "q1": 329.69,
+      "median": 838.86,
+      "q3": 2165.27,
+      "p90": 5204.83,
+      "p99": 26358.89,
+      "max": 570380.61,
+      "skewness": 26.72
+    },
+    "avg_order_value_net": {
+      "mean": 346.33,
+      "std": 446.83,
+      "min": -10953.5,
+      "q1": 170.83,
+      "median": 270.04,
+      "q3": 402.92,
+      "p90": 613.29,
+      "p99": 1730.97,
+      "max": 11880.84,
+      "skewness": 6.08
+    }
+  },
+  "temporal_patterns": {
+    "day_of_week": [
+      {
+        "day_of_week_num": 0,
+        "day_of_week": "Monday",
+        "gross_revenue": 3581594.18,
+        "orders": 6351,
+        "line_items": 179603
+      },
+      {
+        "day_of_week_num": 1,
+        "day_of_week": "Tuesday",
+        "gross_revenue": 4078149.96,
+        "orders": 7291,
+        "line_items": 186402
+      },
+      {
+        "day_of_week_num": 2,
+        "day_of_week": "Wednesday",
+        "gross_revenue": 3488444.33,
+        "orders": 7185,
+        "line_items": 173059
+      },
+      {
+        "day_of_week_num": 3,
+        "day_of_week": "Thursday",
+        "gross_revenue": 4195212.76,
+        "orders": 8288,
+        "line_items": 190465
+      },
+      {
+        "day_of_week_num": 4,
+        "day_of_week": "Friday",
+        "gross_revenue": 3312846.82,
+        "orders": 6096,
+        "line_items": 146071
+      },
+      {
+        "day_of_week_num": 5,
+        "day_of_week": "Saturday",
+        "gross_revenue": 9803.05,
+        "orders": 30,
+        "line_items": 400
+      },
+      {
+        "day_of_week_num": 6,
+        "day_of_week": "Sunday",
+        "gross_revenue": 1799147.28,
+        "orders": 4835,
+        "line_items": 131912
+      }
+    ],
+    "hour_of_day": [
+      {
+        "hour": 6,
+        "gross_revenue": 4.25,
+        "orders": 1
+      },
+      {
+        "hour": 7,
+        "gross_revenue": 75765.57,
+        "orders": 77
+      },
+      {
+        "hour": 8,
+        "gross_revenue": 528185.57,
+        "orders": 998
+      },
+      {
+        "hour": 9,
+        "gross_revenue": 1769631.03,
+        "orders": 2754
+      },
+      {
+        "hour": 10,
+        "gross_revenue": 2581131.33,
+        "orders": 4610
+      },
+      {
+        "hour": 11,
+        "gross_revenue": 2535325.46,
+        "orders": 4903
+      },
+      {
+        "hour": 12,
+        "gross_revenue": 2850377.67,
+        "orders": 6427
+      },
+      {
+        "hour": 13,
+        "gross_revenue": 2548467.54,
+        "orders": 5695
+      },
+      {
+        "hour": 14,
+        "gross_revenue": 2310622.67,
+        "orders": 5070
+      },
+      {
+        "hour": 15,
+        "gross_revenue": 2394943.79,
+        "orders": 4566
+      },
+      {
+        "hour": 16,
+        "gross_revenue": 1570143.8,
+        "orders": 2718
+      },
+      {
+        "hour": 17,
+        "gross_revenue": 861460.13,
+        "orders": 1407
+      },
+      {
+        "hour": 18,
+        "gross_revenue": 273405.02,
+        "orders": 466
+      },
+      {
+        "hour": 19,
+        "gross_revenue": 126830.35,
+        "orders": 332
+      },
+      {
+        "hour": 20,
+        "gross_revenue": 38904.19,
+        "orders": 53
+      }
+    ]
+  },
+  "statistical_tests": {
+    "mannwhitney_aov_intl_vs_uk": {
+      "uk_median_aov_net": 260.22,
+      "intl_median_aov_net": 407.34,
+      "u_statistic": 1908439.5,
+      "p_value": 1.46784381794515e-40
+    },
+    "mannwhitney_freq_intl_vs_uk": {
+      "uk_median_freq": 3.0,
+      "intl_median_freq": 3.0,
+      "u_statistic": 1359033.0,
+      "p_value": 0.14572354116113206
+    },
+    "spearman_freq_vs_cancellation_rate": {
+      "rho": 0.4294,
+      "p_value": 2.3942946982305388e-262
+    },
+    "spearman_recency_vs_net_monetary": {
+      "rho": -0.5183,
+      "p_value": 0.0
+    },
+    "chi2_repeat_buyer_vs_uk_region": {
+      "uk_repeat_rate_pct": 72.45,
+      "intl_repeat_rate_pct": 71.78,
+      "chi2": 0.0766,
+      "dof": 1,
+      "p_value": 0.7820281785000491
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "raw_quality": {
+    "row_count": 1067371,
+    "col_count": 8,
+    "memory_mb": 136.64,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2011-12-09 12:50:00",
+    "date_parse_failures": 0,
+    "exact_duplicate_rows": 34335,
+    "exact_duplicate_pct": 3.217,
+    "missing_counts": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "Price": 0,
+      "Customer ID": 243007,
+      "Country": 0
+    },
+    "missing_pcts": {
+      "Invoice": 0.0,
+      "StockCode": 0.0,
+      "Description": 0.411,
+      "Quantity": 0.0,
+      "InvoiceDate": 0.0,
+      "Price": 0.0,
+      "Customer ID": 22.767,
+      "Country": 0.0
+    },
+    "unique_invoices": 53628,
+    "unique_stock_codes": 5304,
+    "unique_descriptions_nonnull": 5655,
+    "unique_customers": 5942,
+    "unique_countries": 43,
+    "c_invoice_rows": 19494,
+    "a_invoice_rows": 6,
+    "qty_le_zero_rows": 22950,
+    "qty_le_zero_non_c_rows": 3457,
+    "price_lt_zero_rows": 5,
+    "price_eq_zero_rows": 6202,
+    "non_merchandise_code_rows": 5830,
+    "unspecified_country_rows": 756,
+    "stockcodes_with_multiple_descriptions": 1214,
+    "customers_with_multiple_countries": 13,
+    "numeric_stats_raw": {
+      "Quantity": {
+        "count": 1067371,
+        "mean": 9.9389,
+        "std": 172.7058,
+        "min": -80995.0,
+        "p01": -3.0,
+        "p05": 1.0,
+        "q1": 1.0,
+        "median": 3.0,
+        "q3": 10.0,
+        "p95": 30.0,
+        "p99": 100.0,
+        "max": 80995.0,
+        "iqr": 9.0,
+        "iqr_lower_fence": -12.5,
+        "iqr_upper_fence": 23.5,
+        "iqr_outlier_count": 116489,
+        "iqr_outlier_pct": 10.91
+      },
+      "Price": {
+        "count": 1067371,
+        "mean": 4.6494,
+        "std": 123.5531,
+        "min": -53594.36,
+        "p01": 0.21,
+        "p05": 0.42,
+        "q1": 1.25,
+        "median": 2.1,
+        "q3": 4.15,
+        "p95": 9.95,
+        "p99": 18.0,
+        "max": 38970.0,
+        "iqr": 2.9,
+        "iqr_lower_fence": -3.1,
+        "iqr_upper_fence": 8.5,
+        "iqr_outlier_count": 68105,
+        "iqr_outlier_pct": 6.38
+      }
+    }
+  },
+  "cleaning_summary": {
+    "rows_before_cleaning": 1067371,
+    "exact_duplicates_removed": 34335,
+    "rows_after_dedup": 1033036,
+    "description_missing_before": 4275,
+    "description_imputed_from_stockcode": 3910,
+    "description_fallback_unknown": 365,
+    "record_type_breakdown": [
+      {
+        "record_type": "adjustment",
+        "rows": 6,
+        "invoices": 6,
+        "gross_amount": -147614.08,
+        "pct_rows": 0.001
+      },
+      {
+        "record_type": "cancellation",
+        "rows": 19103,
+        "invoices": 8291,
+        "gross_amount": -1462424.18,
+        "pct_rows": 1.849
+      },
+      {
+        "record_type": "cancellation_anomaly",
+        "rows": 1,
+        "invoices": 1,
+        "gross_amount": 373.57,
+        "pct_rows": 0.0
+      },
+      {
+        "record_type": "non_merchandise_sale",
+        "rows": 4572,
+        "invoices": 4406,
+        "gross_amount": 821336.77,
+        "pct_rows": 0.443
+      },
+      {
+        "record_type": "valid_merchandise_sale",
+        "rows": 1003340,
+        "invoices": 39516,
+        "gross_amount": 19643861.62,
+        "pct_rows": 97.125
+      },
+      {
+        "record_type": "write_off_or_zero",
+        "rows": 6014,
+        "invoices": 5379,
+        "gross_amount": 0.0,
+        "pct_rows": 0.582
+      }
+    ],
+    "valid_sales_rows": 1007912,
+    "valid_merchandise_rows": 1003340,
+    "valid_sales_identified_customer_rows": 779425,
+    "valid_sales_guest_rows": 228487,
+    "valid_sales_revenue_total": 20465198.39,
+    "valid_sales_revenue_identified": 17374804.27,
+    "cancellation_amount_total": -1462424.18,
+    "cancellation_amount_identified": -1084812.98,
+    "numeric_stats_valid_sales": {
+      "Quantity": {
+        "count": 1007912,
+        "mean": 11.1172,
+        "std": 128.4701,
+        "min": 1.0,
+        "p01": 1.0,
+        "p05": 1.0,
+        "q1": 1.0,
+        "median": 4.0,
+        "q3": 12.0,
+        "p95": 31.0,
+        "p99": 108.0,
+        "max": 80995.0,
+        "iqr": 11.0,
+        "iqr_lower_fence": -15.5,
+        "iqr_upper_fence": 28.5,
+        "iqr_outlier_count": 53061,
+        "iqr_outlier_pct": 5.26
+      },
+      "Price": {
+        "count": 1007912,
+        "mean": 4.0633,
+        "std": 49.2129,
+        "min": 0.001,
+        "p01": 0.29,
+        "p05": 0.42,
+        "q1": 1.25,
+        "median": 2.1,
+        "q3": 4.13,
+        "p95": 9.95,
+        "p99": 18.0,
+        "max": 25111.09,
+        "iqr": 2.88,
+        "iqr_lower_fence": -3.07,
+        "iqr_upper_fence": 8.45,
+        "iqr_outlier_count": 78998,
+        "iqr_outlier_pct": 7.84
+      },
+      "line_amount": {
+        "count": 1007912,
+        "mean": 20.3045,
+        "std": 205.4217,
+        "min": 0.001,
+        "p01": 0.65,
+        "p05": 1.25,
+        "q1": 4.13,
+        "median": 10.08,
+        "q3": 17.7,
+        "p95": 60.0,
+        "p99": 184.5,
+        "max": 168469.6,
+        "iqr": 13.57,
+        "iqr_lower_fence": -16.225,
+        "iqr_upper_fence": 38.055,
+        "iqr_outlier_count": 84953,
+        "iqr_outlier_pct": 8.43
+      }
+    },
+    "top_extreme_positive_qty": [
+      {
+        "Invoice": "581483",
+        "StockCode": "23843",
+        "description_clean": "PAPER CRAFT , LITTLE BIRDIE",
+        "Quantity": 80995,
+        "Price": 2.08,
+        "line_amount": 168469.6,
+        "customer_id": "16446",
+        "invoice_dt": "2011-12-09 09:15:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "541431",
+        "StockCode": "23166",
+        "description_clean": "MEDIUM CERAMIC TOP STORAGE JAR",
+        "Quantity": 74215,
+        "Price": 1.04,
+        "line_amount": 77183.6,
+        "customer_id": "12346",
+        "invoice_dt": "2011-01-18 10:01:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "497946",
+        "StockCode": "37410",
+        "description_clean": "BLACK AND WHITE PAISLEY FLOWER MUG",
+        "Quantity": 19152,
+        "Price": 0.1,
+        "line_amount": 1915.2,
+        "customer_id": "13902",
+        "invoice_dt": "2010-02-15 11:57:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "501534",
+        "StockCode": "21099",
+        "description_clean": "SET/6 STRAWBERRY PAPER CUPS",
+        "Quantity": 12960,
+        "Price": 0.1,
+        "line_amount": 1296.0,
+        "customer_id": "13902",
+        "invoice_dt": "2010-03-17 13:09:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "501534",
+        "StockCode": "21091",
+        "description_clean": "SET/6 WOODLAND PAPER PLATES",
+        "Quantity": 12960,
+        "Price": 0.1,
+        "line_amount": 1296.0,
+        "customer_id": "13902",
+        "invoice_dt": "2010-03-17 13:09:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "501534",
+        "StockCode": "21085",
+        "description_clean": "SET/6 WOODLAND PAPER CUPS",
+        "Quantity": 12744,
+        "Price": 0.1,
+        "line_amount": 1274.4,
+        "customer_id": "13902",
+        "invoice_dt": "2010-03-17 13:09:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "578841",
+        "StockCode": "84826",
+        "description_clean": "ASSTD DESIGN 3D PAPER STICKERS",
+        "Quantity": 12540,
+        "Price": 0.0,
+        "line_amount": 0.0,
+        "customer_id": "13256",
+        "invoice_dt": "2011-11-25 15:57:00",
+        "record_type": "write_off_or_zero"
+      },
+      {
+        "Invoice": "501534",
+        "StockCode": "21092",
+        "description_clean": "SET/6 STRAWBERRY PAPER PLATES",
+        "Quantity": 12480,
+        "Price": 0.1,
+        "line_amount": 1248.0,
+        "customer_id": "13902",
+        "invoice_dt": "2010-03-17 13:09:00",
+        "record_type": "valid_merchandise_sale"
+      },
+      {
+        "Invoice": "507637",
+        "StockCode": "84016",
+        "description_clean": "FLAG OF ST GEORGE CAR FLAG",
+        "Quantity": 10200,
+        "Price": 0.0,
+        "line_amount": 0.0,
+        "customer_id": "NULL",
+        "invoice_dt": "2010-05-10 14:55:00",
+        "record_type": "write_off_or_zero"
+      },
+      {
+        "Invoice": "502269",
+        "StockCode": "21981",
+        "description_clean": "PACK OF 12 WOODLAND TISSUES",
+        "Quantity": 10000,
+        "Price": 0.25,
+        "line_amount": 2500.0,
+        "customer_id": "17940",
+        "invoice_dt": "2010-03-23 15:36:00",
+        "record_type": "valid_merchandise_sale"
+      }
+    ],
+    "top_extreme_negative_qty": [
+      {
+        "Invoice": "C581484",
+        "StockCode": "23843",
+        "description_clean": "PAPER CRAFT , LITTLE BIRDIE",
+        "Quantity": -80995,
+        "Price": 2.08,
+        "line_amount": -168469.6,
+        "customer_id": "16446",
+        "invoice_dt": "2011-12-09 09:27:00",
+        "record_type": "cancellation"
+      },
+      {
+        "Invoice": "C541433",
+        "StockCode": "23166",
+        "description_clean": "MEDIUM CERAMIC TOP STORAGE JAR",
+        "Quantity": -74215,
+        "Price": 1.04,
+        "line_amount": -77183.6,
+        "customer_id": "12346",
+        "invoice_dt": "2011-01-18 10:17:00",
+        "record_type": "cancellation"
+      }
+    ]
+  }
+}
