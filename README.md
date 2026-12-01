@@ -42,13 +42,13 @@ The primary source is the UCI Machine Learning Repository *Online Retail II* dat
 | Dataset | Source / Script | Period | Rows | Columns | Format |
 |---|---|---|---|---|---|
 | `online_retail_II.csv` | UCI Online Retail II (Local Raw) | 2009-12-01 to 2011-12-09 | 1,067,371 | 8 | CSV |
-| `online_retail_II_cleaned.parquet` | `script/01_profile_and_clean.py` | 2009-12-01 to 2011-12-09 | 1,033,036 | 16 | Parquet |
-| `online_retail_II_transformed.parquet` | `script/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 1,033,036 | 24 | Parquet |
-| `online_retail_II_monthly_kpis.parquet` | `script/02_transform_and_analyze.py` | 2009-12 to 2011-12 | 25 | 14 | Parquet |
-| `online_retail_II_customer_rfm.parquet` | `script/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 5,878 | 19 | Parquet |
-| `online_retail_II_cohort_retention.parquet` | `script/02_transform_and_analyze.py` | 2009-12 to 2011-12 | 325 | 8 | Parquet |
-| `online_retail_II_country_summary.parquet` | `script/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 43 | 12 | Parquet |
-| `online_retail_II_product_summary.parquet` | `script/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 5,087 | 13 | Parquet |
+| `online_retail_II_cleaned.parquet` | `scripts/01_profile_and_clean.py` | 2009-12-01 to 2011-12-09 | 1,033,036 | 16 | Parquet |
+| `online_retail_II_transformed.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 1,033,036 | 24 | Parquet |
+| `online_retail_II_monthly_kpis.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12 to 2011-12 | 25 | 14 | Parquet |
+| `online_retail_II_customer_rfm.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 5,878 | 19 | Parquet |
+| `online_retail_II_cohort_retention.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12 to 2011-12 | 325 | 8 | Parquet |
+| `online_retail_II_country_summary.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 43 | 12 | Parquet |
+| `online_retail_II_product_summary.parquet` | `scripts/02_transform_and_analyze.py` | 2009-12-01 to 2011-12-09 | 5,087 | 13 | Parquet |
 | `analysis_results.json` & `profiling_and_cleaning_report.json` | Analytical Pipeline Outputs | 2009-12-01 to 2011-12-09 | Summary JSON | Nested | JSON |
 
 ## Tech Stack
@@ -82,7 +82,7 @@ The investigation follows the standardized 10-stage analytical workflow, with fu
 
 ## Data Cleaning
 
-Data cleaning is implemented non-destructively in [01_profile_and_clean.py](script/01_profile_and_clean.py), preserving the raw source file while removing exact technical duplicates and explicitly classifying every transaction line item via `record_type` rather than silently discarding business reversals or guest orders.
+Data cleaning is implemented non-destructively in [01_profile_and_clean.py](scripts/01_profile_and_clean.py), preserving the raw source file while removing exact technical duplicates and explicitly classifying every transaction line item via `record_type` rather than silently discarding business reversals or guest orders.
 
 | Issue ID | Data Quality Issue | Scope / Volume | Cleaning Action Applied |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Data cleaning is implemented non-destructively in [01_profile_and_clean.py](scri
 
 ## Data Transformation & Preparation
 
-Transformation logic in [02_transform_and_analyze.py](script/02_transform_and_analyze.py) aggregates cleaned line items into analytical tables at monthly, customer, cohort, country, and SKU granularities while flagging the partial December 2011 window (9 days only).
+Transformation logic in [02_transform_and_analyze.py](scripts/02_transform_and_analyze.py) aggregates cleaned line items into analytical tables at monthly, customer, cohort, country, and SKU granularities while flagging the partial December 2011 window (9 days only).
 
 | Transformation Step | Target Grain / Artifact | Key Features & Business Logic |
 |---|---|---|
@@ -162,9 +162,9 @@ The analytical pipeline decouples heavy CSV profiling and cleaning from metric a
 
 ```mermaid
 flowchart LR
-    A["dataset/online_retail_II.csv<br/>(1,067,371 Raw Rows)"] --> B["script/01_profile_and_clean.py<br/>Deduplication, Imputation & Audit Flags"]
+    A["dataset/online_retail_II.csv<br/>(1,067,371 Raw Rows)"] --> B["scripts/01_profile_and_clean.py<br/>Deduplication, Imputation & Audit Flags"]
     B --> C["online_retail_II_cleaned.parquet<br/>(1,033,036 Rows x 16 Cols)"]
-    C --> D["script/02_transform_and_analyze.py<br/>Cohort, RFM, Pareto & SciPy Tests"]
+    C --> D["scripts/02_transform_and_analyze.py<br/>Cohort, RFM, Pareto & SciPy Tests"]
     D --> E["Aggregated Parquet & JSON<br/>(Monthly, RFM, Cohort, Country, SKU)"]
     E --> F["dashboard/python/backend/main.py<br/>FastAPI Filtered REST API"]
     F --> G["dashboard/python/frontend/<br/>Next.js Dark-Mode Interactive Dashboard"]
@@ -335,12 +335,12 @@ To reproduce the cleaned datasets, statistical outputs, and interactive web dash
 
 1. **Install Python analytical and backend dependencies:**
    ```bash
-   pip install -r script/requirements.txt
+   pip install -r scripts/requirements.txt
    ```
 2. **Run profiling, cleaning, and analytical modeling scripts (if regenerating Parquet/JSON from raw CSV):**
    ```bash
-   python script/01_profile_and_clean.py
-   python script/02_transform_and_analyze.py
+   python scripts/01_profile_and_clean.py
+   python scripts/02_transform_and_analyze.py
    ```
 3. **Start the FastAPI analytical backend from `dashboard/python/backend/`:**
    ```bash
